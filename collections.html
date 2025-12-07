@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nostra | Collections</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="main-header">
+  <div class="logo">Nostra</div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="collections.html" class="active">Collections</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+</header>
+
+<section class="collections-hero">
+  <h1>Our Colorful Collections</h1>
+  <p>Search and filter products using JavaScript.</p>
+</section>
+
+<section class="filters-section">
+  <div class="search-box">
+    <label for="searchInput">Search Products</label>
+    <input type="text" id="searchInput" placeholder="Search by name..." />
+  </div>
+
+  <div class="filter-box">
+    <h3>Filter by Category</h3>
+    <div class="filter-chips">
+      <button class="chip active" data-category="all">All</button>
+      <button class="chip" data-category="hoodie">Hoodies</button>
+      <button class="chip" data-category="tshirt">T‑Shirts</button>
+      <button class="chip" data-category="shoes">Shoes</button>
+      <button class="chip" data-category="accessories">Accessories</button>
+    </div>
+  </div>
+
+  <div class="filter-box">
+    <h3>Filter by Price</h3>
+    <div class="price-filter">
+      <span>Max Price: ₹<span id="priceValue">3000</span></span>
+      <input type="range" id="priceRange" min="500" max="3000" value="3000" step="100" />
+    </div>
+  </div>
+</section>
+
+<section class="collections-list" id="productList">
+  <!-- Each product has data attributes for JS filter -->
+  <article class="product-card" data-name="Neon Street Hoodie" data-category="hoodie" data-price="1899">
+    <span class="badge">Hot</span>
+    <div class="product-img img-1"></div>
+    <h3>Neon Street Hoodie</h3>
+    <p class="product-price">₹1,899</p>
+    <p class="product-category">Hoodie</p>
+  </article>
+
+  <article class="product-card" data-name="Pastel Summer Tee" data-category="tshirt" data-price="999">
+    <span class="badge badge-green">New</span>
+    <div class="product-img img-2"></div>
+    <h3>Pastel Summer Tee</h3>
+    <p class="product-price">₹999</p>
+    <p class="product-category">T‑Shirt</p>
+  </article>
+
+  <article class="product-card" data-name="Gradient Runner Sneakers" data-category="shoes" data-price="2499">
+    <span class="badge badge-purple">Sale</span>
+    <div class="product-img img-3"></div>
+    <h3>Gradient Runner Sneakers</h3>
+    <p class="product-price">₹2,499</p>
+    <p class="product-category">Shoes</p>
+  </article>
+
+  <article class="product-card" data-name="Galaxy Print Cap" data-category="accessories" data-price="799">
+    <span class="badge badge-blue">Hot</span>
+    <div class="product-img img-4"></div>
+    <h3>Galaxy Print Cap</h3>
+    <p class="product-price">₹799</p>
+    <p class="product-category">Accessories</p>
+  </article>
+
+  <article class="product-card" data-name="Sunrise Gradient Hoodie" data-category="hoodie" data-price="2199">
+    <span class="badge badge-green">New</span>
+    <div class="product-img img-5"></div>
+    <h3>Sunrise Gradient Hoodie</h3>
+    <p class="product-price">₹2,199</p>
+    <p class="product-category">Hoodie</p>
+  </article>
+
+  <article class="product-card" data-name="Retro Color Block Tee" data-category="tshirt" data-price="1199">
+    <span class="badge">Hot</span>
+    <div class="product-img img-6"></div>
+    <h3>Retro Color Block Tee</h3>
+    <p class="product-price">₹1,199</p>
+    <p class="product-category">T‑Shirt</p>
+  </article>
+</section>
+
+<p class="no-results" id="noResults" style="display:none;">
+  No products found. Try a different search or filter.
+</p>
+
+<footer class="main-footer">
+  <p>© 2025 Nostra. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
